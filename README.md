@@ -4,10 +4,11 @@ Soy **Administrativa de Facturación** en transición hacia **Data Analytics** (
 
 ---
 
-#### 🚀 Proyecto Destacado (En desarrollo)
-* 📉 **Análisis de Impagos y Riesgo en Aseguradoras** `🚧 En curso`
-  * **Enfoque de negocio:** Estudio de tasas de morosidad, validación de integridad del dato y detección de patrones de impago para optimizar el seguimiento financiero y comercial.
-  * **Stack aplicado:** Extracción y limpieza con **Python (Pandas, NumPy)** y **SQL (MySQL)**, contraste de métricas en **Excel** y diseño de cuadros de mando de KPIs en **Tableau**.
+#### 🚀 Proyecto Destacado: Radar de Impagos y Riesgo en Aseguradoras
+* 📊 **[Análisis de Impagos y Riesgo en Aseguradoras](https://github.com/andreajaramillovera03-cmd/radar-de-impagos)*(Completado)*
+  * **Enfoque de negocio:** Estudio de tasas de morosidad, validación de integridad del dato y detección de **16.828,21 €** pendientes de cobro para optimizar el seguimiento financiero y comercial.
+  * **Stack aplicado:** Extracción y limpieza con **Python (Pandas, NumPy)**, **SQL (MySQL)**, contraste de métricas en **Excel** y diseño de cuadros de mando de KPIs en **Tableau**.
+* 🔗 **[Explorar Dashboard Interactivo en Tableau Public.(https://public.tableau.com/app/profile/andrea.jaramillo2021/viz/Radardeimpagos/Dashboard1#1)**
 
 ---
 
